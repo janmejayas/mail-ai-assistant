@@ -2,6 +2,8 @@
 
 A Gmail-connected mail client with an AI co-pilot that **controls the UI directly** — it composes, sends, searches, filters, and navigates through natural language, rather than just replying in a chat box.
 
+🚀 **Live Deployment**: [mail-ai-assistant-orcin.vercel.app](https://mail-ai-assistant-orcin.vercel.app/)
+
 ## Setup & running locally
 
 ### 1. Prerequisites
@@ -12,7 +14,7 @@ A Gmail-connected mail client with an AI co-pilot that **controls the UI directl
 ### 2. Google OAuth credentials
 1. Go to [Google Cloud Console](https://console.cloud.google.com/) → APIs & Services → Credentials.
 2. Create an **OAuth 2.0 Client ID** (type: Web application).
-3. Add `http://localhost:3000/api/auth/google/callback` as an authorized redirect URI.
+3. Add `http://localhost:3000/api/auth/google/callback` and `https://mail-ai-assistant-orcin.vercel.app/api/auth/google/callback` as authorized redirect URIs.
 4. Enable the **Gmail API** for the project.
 5. Add your Google account as a test user under the OAuth consent screen (while the app is in "Testing" mode).
 
